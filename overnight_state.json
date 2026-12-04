@@ -1,5 +1,11 @@
 {
     "_meta": {
         "last_quality_date": "2026-11-24"
+    },
+    "S": {
+        "close_date": "2026-12-04",
+        "early_price": 32.05,
+        "close_price": 32.05,
+        "signals": []
     }
 }
