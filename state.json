@@ -1392,12 +1392,12 @@
         "last_checked_at": "2026-12-03T09:14:56+00:00"
     },
     "FRHC": {
-        "state": "IDLE",
+        "state": "RIDING",
         "symbol": "FRHC",
         "mic": null,
-        "entry_px": null,
-        "peak_px": null,
-        "updated_at": "2026-07-07T15:49:09+00:00"
+        "entry_px": 169.1827,
+        "peak_px": 169.1827,
+        "updated_at": "2026-12-08T19:11:14+00:00"
     },
     "GIBO": {
         "state": "IDLE",
@@ -4617,8 +4617,8 @@
         "mic": null,
         "entry_px": 27.235,
         "peak_px": 35.425,
-        "updated_at": "2026-11-23T18:51:54+00:00",
-        "last_checked_at": "2026-11-23T18:51:54+00:00"
+        "updated_at": "2026-12-08T19:11:14+00:00",
+        "last_checked_at": "2026-12-08T19:11:14+00:00"
     },
     "EAF": {
         "state": "IDLE",
@@ -4643,8 +4643,8 @@
         "mic": null,
         "entry_px": 23.2465,
         "peak_px": 26.75,
-        "updated_at": "2026-11-23T18:52:02+00:00",
-        "last_checked_at": "2026-11-23T18:52:02+00:00"
+        "updated_at": "2026-12-08T19:11:22+00:00",
+        "last_checked_at": "2026-12-08T19:11:22+00:00"
     },
     "LTCC": {
         "state": "IDLE",
@@ -4748,9 +4748,9 @@
         "symbol": "PTC",
         "mic": null,
         "entry_px": 193.39999,
-        "peak_px": 196.57001,
-        "updated_at": "2026-11-24T04:07:30+00:00",
-        "last_checked_at": "2026-11-24T04:07:30+00:00"
+        "peak_px": 196.96,
+        "updated_at": "2026-12-08T19:11:31+00:00",
+        "last_checked_at": "2026-12-08T19:11:30+00:00"
     },
     "XP": {
         "state": "IDLE",
@@ -4805,9 +4805,9 @@
         "symbol": "RXO",
         "mic": null,
         "entry_px": 28.31,
-        "peak_px": 29.1,
-        "updated_at": "2026-11-24T04:07:38+00:00",
-        "last_checked_at": "2026-11-24T04:07:38+00:00"
+        "peak_px": 29.55,
+        "updated_at": "2026-12-08T19:11:39+00:00",
+        "last_checked_at": "2026-12-08T19:11:39+00:00"
     },
     "INTT": {
         "state": "IDLE",
@@ -4847,8 +4847,8 @@
         "mic": null,
         "entry_px": 31.075,
         "peak_px": 31.885,
-        "updated_at": "2026-11-24T04:07:46+00:00",
-        "last_checked_at": "2026-11-24T04:07:46+00:00"
+        "updated_at": "2026-12-08T19:11:47+00:00",
+        "last_checked_at": "2026-12-08T19:11:47+00:00"
     },
     "FEDU": {
         "state": "IDLE",
@@ -4872,8 +4872,8 @@
         "mic": null,
         "entry_px": 36.3,
         "peak_px": 36.48,
-        "updated_at": "2026-11-24T04:07:54+00:00",
-        "last_checked_at": "2026-11-24T04:07:54+00:00"
+        "updated_at": "2026-12-08T19:11:55+00:00",
+        "last_checked_at": "2026-12-08T19:11:55+00:00"
     },
     "KLRA": {
         "state": "IDLE",
@@ -5724,13 +5724,12 @@
         "last_checked_at": "2026-12-07T20:21:17+00:00"
     },
     "SENS": {
-        "state": "IDLE",
+        "state": "RIDING",
         "symbol": "SENS",
         "mic": null,
-        "entry_px": null,
-        "peak_px": null,
-        "updated_at": "2026-11-20T15:50:05+00:00",
-        "cooldown_until": "2026-11-22T15:50:05+00:00"
+        "entry_px": 11.4342,
+        "peak_px": 11.4342,
+        "updated_at": "2026-12-08T19:11:13+00:00"
     },
     "CSQR": {
         "state": "IDLE",
@@ -5756,17 +5755,17 @@
         "mic": null,
         "entry_px": 10.87,
         "peak_px": 10.87,
-        "updated_at": "2026-11-24T04:08:03+00:00",
-        "last_checked_at": "2026-11-24T04:08:02+00:00"
+        "updated_at": "2026-12-08T19:12:03+00:00",
+        "last_checked_at": "2026-12-08T19:12:03+00:00"
     },
     "CARL": {
         "state": "RIDING",
         "symbol": "CARL",
         "mic": null,
         "entry_px": 17.33,
-        "peak_px": 17.91,
-        "updated_at": "2026-11-24T04:08:11+00:00",
-        "last_checked_at": "2026-11-24T04:08:11+00:00"
+        "peak_px": 25.88,
+        "updated_at": "2026-12-08T19:12:12+00:00",
+        "last_checked_at": "2026-12-08T19:12:11+00:00"
     },
     "AZTA": {
         "state": "RIDING",
