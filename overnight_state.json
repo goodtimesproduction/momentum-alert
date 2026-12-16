@@ -2,10 +2,28 @@
     "_meta": {
         "last_quality_date": "2026-12-08"
     },
-    "S": {
-        "close_date": "2026-12-04",
-        "early_price": 32.05,
-        "close_price": 32.05,
+    "ALKS": {
+        "close_date": "2026-12-16",
+        "early_price": 68.23,
+        "close_price": 68.23,
+        "signals": []
+    },
+    "XENE": {
+        "close_date": "2026-12-16",
+        "early_price": 52.83,
+        "close_price": 52.83,
+        "signals": []
+    },
+    "FRVO": {
+        "close_date": "2026-12-16",
+        "early_price": 16.59,
+        "close_price": 16.59,
+        "signals": []
+    },
+    "JBL": {
+        "close_date": "2026-12-16",
+        "early_price": 286.19,
+        "close_price": 286.19,
         "signals": []
     }
 }
