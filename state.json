@@ -2588,7 +2588,7 @@
         "entry_px": 93.5,
         "peak_px": 94.96,
         "updated_at": "2026-11-09T16:58:47+00:00",
-        "last_checked_at": "2026-12-04T15:41:56+00:00"
+        "last_checked_at": "2026-12-21T23:10:14+00:00"
     },
     "ULH": {
         "state": "IDLE",
@@ -2816,17 +2816,17 @@
         "mic": null,
         "entry_px": 13.43,
         "peak_px": 16.96,
-        "updated_at": "2026-12-04T22:53:07+00:00",
-        "last_checked_at": "2026-12-04T22:53:07+00:00"
+        "updated_at": "2026-12-21T23:11:04+00:00",
+        "last_checked_at": "2026-12-21T23:11:04+00:00"
     },
     "TATT": {
         "state": "RIDING",
         "symbol": "TATT",
         "mic": null,
         "entry_px": 37.01,
-        "peak_px": 41.51,
-        "updated_at": "2026-12-04T22:53:15+00:00",
-        "last_checked_at": "2026-12-04T22:53:15+00:00"
+        "peak_px": 45.61,
+        "updated_at": "2026-12-21T23:11:12+00:00",
+        "last_checked_at": "2026-12-21T23:11:12+00:00"
     },
     "MTRN": {
         "state": "IDLE",
@@ -3635,13 +3635,13 @@
         "updated_at": "2026-08-17T08:10:22+00:00"
     },
     "MF": {
-        "state": "RIDING",
+        "state": "IDLE",
         "symbol": "MF",
         "mic": null,
-        "entry_px": 14.33,
-        "peak_px": 20.95,
-        "updated_at": "2026-12-04T22:52:50+00:00",
-        "last_checked_at": "2026-12-04T22:52:50+00:00"
+        "entry_px": null,
+        "peak_px": null,
+        "updated_at": "2026-12-21T23:10:48+00:00",
+        "cooldown_until": "2026-12-23T23:10:48+00:00"
     },
     "ETON": {
         "state": "RIDING",
@@ -4409,8 +4409,9 @@
         "symbol": "S",
         "mic": null,
         "entry_px": 31.89,
-        "peak_px": 31.89,
-        "updated_at": "2026-12-04T22:52:25+00:00"
+        "peak_px": 34.044998,
+        "updated_at": "2026-12-21T23:10:22+00:00",
+        "last_checked_at": "2026-12-21T23:10:22+00:00"
     },
     "NTSK": {
         "state": "RIDING",
@@ -4961,12 +4962,13 @@
         "updated_at": "2026-10-19T20:13:28+00:00"
     },
     "CTY": {
-        "state": "RIDING",
+        "state": "IDLE",
         "symbol": "CTY",
         "mic": null,
-        "entry_px": 29.91,
-        "peak_px": 29.91,
-        "updated_at": "2026-12-04T22:52:25+00:00"
+        "entry_px": null,
+        "peak_px": null,
+        "updated_at": "2026-12-21T23:10:31+00:00",
+        "cooldown_until": "2026-12-23T23:10:31+00:00"
     },
     "IAM": {
         "state": "RIDING",
@@ -5900,9 +5902,9 @@
         "symbol": "ANT",
         "mic": null,
         "entry_px": 97.17,
-        "peak_px": 126,
-        "updated_at": "2026-12-04T22:52:42+00:00",
-        "last_checked_at": "2026-12-04T22:52:42+00:00"
+        "peak_px": 148.3019,
+        "updated_at": "2026-12-21T23:10:39+00:00",
+        "last_checked_at": "2026-12-21T23:10:39+00:00"
     },
     "KRNT": {
         "state": "RIDING",
@@ -5910,8 +5912,8 @@
         "mic": null,
         "entry_px": 14.75,
         "peak_px": 15.15,
-        "updated_at": "2026-12-04T22:52:59+00:00",
-        "last_checked_at": "2026-12-04T22:52:58+00:00"
+        "updated_at": "2026-12-21T23:10:56+00:00",
+        "last_checked_at": "2026-12-21T23:10:56+00:00"
     },
     "NYYY": {
         "state": "IDLE",
@@ -6337,5 +6339,21 @@
         "entry_px": 11.85,
         "peak_px": 11.85,
         "updated_at": "2026-12-21T16:26:57+00:00"
+    },
+    "DPU": {
+        "state": "RIDING",
+        "symbol": "DPU",
+        "mic": null,
+        "entry_px": 29.01,
+        "peak_px": 29.01,
+        "updated_at": "2026-12-21T23:10:13+00:00"
+    },
+    "AGLT": {
+        "state": "RIDING",
+        "symbol": "AGLT",
+        "mic": null,
+        "entry_px": 16.17,
+        "peak_px": 16.17,
+        "updated_at": "2026-12-21T23:10:14+00:00"
     }
 }
