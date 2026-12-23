@@ -1530,9 +1530,9 @@
         "symbol": "PHOE",
         "mic": null,
         "entry_px": 19.49,
-        "peak_px": 19.49,
-        "updated_at": "2026-12-09T04:10:48+00:00",
-        "last_checked_at": "2026-12-09T04:10:48+00:00"
+        "peak_px": 22.15,
+        "updated_at": "2026-12-23T14:30:54+00:00",
+        "last_checked_at": "2026-12-23T14:30:53+00:00"
     },
     "AGIO": {
         "state": "IDLE",
@@ -4116,9 +4116,9 @@
         "symbol": "ANF",
         "mic": null,
         "entry_px": 175.47501,
-        "peak_px": 179.44,
-        "updated_at": "2026-12-09T04:10:56+00:00",
-        "last_checked_at": "2026-12-09T04:10:56+00:00"
+        "peak_px": 184.22,
+        "updated_at": "2026-12-23T14:31:02+00:00",
+        "last_checked_at": "2026-12-23T14:31:02+00:00"
     },
     "PLAB": {
         "state": "IDLE",
@@ -4861,8 +4861,8 @@
         "mic": null,
         "entry_px": 31.075,
         "peak_px": 31.885,
-        "updated_at": "2026-12-08T19:11:47+00:00",
-        "last_checked_at": "2026-12-08T19:11:47+00:00"
+        "updated_at": "2026-12-23T14:30:13+00:00",
+        "last_checked_at": "2026-12-23T14:30:12+00:00"
     },
     "FEDU": {
         "state": "IDLE",
@@ -4887,7 +4887,7 @@
         "entry_px": 36.3,
         "peak_px": 36.48,
         "updated_at": "2026-12-08T19:11:55+00:00",
-        "last_checked_at": "2026-12-08T19:11:55+00:00"
+        "last_checked_at": "2026-12-23T14:30:21+00:00"
     },
     "KLRA": {
         "state": "IDLE",
@@ -5770,27 +5770,27 @@
         "symbol": "RSKD",
         "mic": null,
         "entry_px": 10.87,
-        "peak_px": 10.87,
-        "updated_at": "2026-12-08T19:12:03+00:00",
-        "last_checked_at": "2026-12-08T19:12:03+00:00"
+        "peak_px": 10.91,
+        "updated_at": "2026-12-23T14:30:29+00:00",
+        "last_checked_at": "2026-12-23T14:30:29+00:00"
     },
     "CARL": {
         "state": "RIDING",
         "symbol": "CARL",
         "mic": null,
         "entry_px": 17.33,
-        "peak_px": 25.88,
-        "updated_at": "2026-12-08T19:12:12+00:00",
-        "last_checked_at": "2026-12-08T19:12:11+00:00"
+        "peak_px": 26,
+        "updated_at": "2026-12-23T14:30:37+00:00",
+        "last_checked_at": "2026-12-23T14:30:37+00:00"
     },
     "AZTA": {
         "state": "RIDING",
         "symbol": "AZTA",
         "mic": null,
         "entry_px": 47.0983,
-        "peak_px": 50.09,
-        "updated_at": "2026-12-09T04:10:40+00:00",
-        "last_checked_at": "2026-12-09T04:10:40+00:00"
+        "peak_px": 50.41,
+        "updated_at": "2026-12-23T14:30:45+00:00",
+        "last_checked_at": "2026-12-23T14:30:45+00:00"
     },
     "CAPR": {
         "state": "IDLE",
@@ -5942,8 +5942,8 @@
         "mic": null,
         "entry_px": 13.73,
         "peak_px": 13.73,
-        "updated_at": "2026-12-09T04:11:05+00:00",
-        "last_checked_at": "2026-12-09T04:11:04+00:00"
+        "updated_at": "2026-12-23T14:31:10+00:00",
+        "last_checked_at": "2026-12-23T14:31:10+00:00"
     },
     "COGT": {
         "state": "IDLE",
