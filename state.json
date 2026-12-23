@@ -1400,8 +1400,9 @@
         "symbol": "FRHC",
         "mic": null,
         "entry_px": 169.1827,
-        "peak_px": 169.1827,
-        "updated_at": "2026-12-08T19:11:14+00:00"
+        "peak_px": 196.60001,
+        "updated_at": "2026-12-23T00:52:48+00:00",
+        "last_checked_at": "2026-12-23T00:52:48+00:00"
     },
     "GIBO": {
         "state": "RIDING",
@@ -4360,8 +4361,8 @@
         "mic": null,
         "entry_px": 10.88,
         "peak_px": 11.205,
-        "updated_at": "2026-12-08T06:48:25+00:00",
-        "last_checked_at": "2026-12-08T06:48:25+00:00"
+        "updated_at": "2026-12-23T00:52:24+00:00",
+        "last_checked_at": "2026-12-23T00:52:24+00:00"
     },
     "ACVA": {
         "state": "RIDING",
@@ -4370,7 +4371,7 @@
         "entry_px": 10.43,
         "peak_px": 10.51,
         "updated_at": "2026-11-10T21:22:27+00:00",
-        "last_checked_at": "2026-12-08T06:48:33+00:00"
+        "last_checked_at": "2026-12-23T00:52:32+00:00"
     },
     "KRSA": {
         "state": "IDLE",
@@ -4628,8 +4629,8 @@
         "mic": null,
         "entry_px": 27.235,
         "peak_px": 35.425,
-        "updated_at": "2026-12-08T19:11:14+00:00",
-        "last_checked_at": "2026-12-08T19:11:14+00:00"
+        "updated_at": "2026-12-23T00:52:57+00:00",
+        "last_checked_at": "2026-12-23T00:52:56+00:00"
     },
     "EAF": {
         "state": "IDLE",
@@ -4653,9 +4654,9 @@
         "symbol": "SGRY",
         "mic": null,
         "entry_px": 23.2465,
-        "peak_px": 26.75,
-        "updated_at": "2026-12-08T19:11:22+00:00",
-        "last_checked_at": "2026-12-08T19:11:22+00:00"
+        "peak_px": 27.02,
+        "updated_at": "2026-12-23T00:53:05+00:00",
+        "last_checked_at": "2026-12-23T00:53:05+00:00"
     },
     "LTCC": {
         "state": "IDLE",
@@ -4761,8 +4762,8 @@
         "mic": null,
         "entry_px": 193.39999,
         "peak_px": 196.96,
-        "updated_at": "2026-12-08T19:11:31+00:00",
-        "last_checked_at": "2026-12-08T19:11:30+00:00"
+        "updated_at": "2026-12-23T00:53:13+00:00",
+        "last_checked_at": "2026-12-23T00:53:13+00:00"
     },
     "XP": {
         "state": "IDLE",
@@ -4818,9 +4819,9 @@
         "symbol": "RXO",
         "mic": null,
         "entry_px": 28.31,
-        "peak_px": 29.55,
-        "updated_at": "2026-12-08T19:11:39+00:00",
-        "last_checked_at": "2026-12-08T19:11:39+00:00"
+        "peak_px": 29.635,
+        "updated_at": "2026-12-23T00:53:21+00:00",
+        "last_checked_at": "2026-12-23T00:53:21+00:00"
     },
     "INTT": {
         "state": "IDLE",
@@ -5743,7 +5744,8 @@
         "mic": null,
         "entry_px": 11.4342,
         "peak_px": 11.4342,
-        "updated_at": "2026-12-08T19:11:13+00:00"
+        "updated_at": "2026-12-23T00:52:40+00:00",
+        "last_checked_at": "2026-12-23T00:52:40+00:00"
     },
     "CSQR": {
         "state": "IDLE",
@@ -6359,5 +6361,21 @@
         "entry_px": 16.17,
         "peak_px": 16.17,
         "updated_at": "2026-12-21T23:10:14+00:00"
+    },
+    "ZCSH": {
+        "state": "RIDING",
+        "symbol": "ZCSH",
+        "mic": null,
+        "entry_px": 19.34,
+        "peak_px": 19.34,
+        "updated_at": "2026-12-23T00:52:23+00:00"
+    },
+    "CYPH": {
+        "state": "RIDING",
+        "symbol": "CYPH",
+        "mic": null,
+        "entry_px": 10.795,
+        "peak_px": 10.795,
+        "updated_at": "2026-12-23T00:52:24+00:00"
     }
 }
