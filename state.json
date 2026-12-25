@@ -5422,8 +5422,8 @@
         "mic": null,
         "entry_px": 163.97,
         "peak_px": 172.31,
-        "updated_at": "2026-12-15T02:58:53+00:00",
-        "last_checked_at": "2026-12-15T02:58:52+00:00"
+        "updated_at": "2026-12-25T19:58:17+00:00",
+        "last_checked_at": "2026-12-25T19:58:17+00:00"
     },
     "YOU": {
         "state": "IDLE",
@@ -5440,8 +5440,8 @@
         "mic": null,
         "entry_px": 16.17,
         "peak_px": 17.145,
-        "updated_at": "2026-12-15T02:59:09+00:00",
-        "last_checked_at": "2026-12-15T02:59:09+00:00"
+        "updated_at": "2026-12-25T19:58:25+00:00",
+        "last_checked_at": "2026-12-25T19:58:25+00:00"
     },
     "OPRT": {
         "state": "IDLE",
@@ -5458,8 +5458,8 @@
         "mic": null,
         "entry_px": 105.5,
         "peak_px": 108.11,
-        "updated_at": "2026-12-15T02:59:17+00:00",
-        "last_checked_at": "2026-12-15T02:59:17+00:00"
+        "updated_at": "2026-12-25T19:58:33+00:00",
+        "last_checked_at": "2026-12-25T19:58:33+00:00"
     },
     "DFH": {
         "state": "IDLE",
@@ -5476,8 +5476,8 @@
         "mic": null,
         "entry_px": 92.87,
         "peak_px": 98.18,
-        "updated_at": "2026-12-15T02:59:25+00:00",
-        "last_checked_at": "2026-12-15T02:59:25+00:00"
+        "updated_at": "2026-12-25T19:58:42+00:00",
+        "last_checked_at": "2026-12-25T19:58:41+00:00"
     },
     "WEYS": {
         "state": "IDLE",
@@ -5853,18 +5853,18 @@
         "symbol": "LFTO",
         "mic": null,
         "entry_px": 24.21,
-        "peak_px": 27.925,
-        "updated_at": "2026-12-15T02:58:44+00:00",
-        "last_checked_at": "2026-12-15T02:58:44+00:00"
+        "peak_px": 33.69,
+        "updated_at": "2026-12-25T19:58:09+00:00",
+        "last_checked_at": "2026-12-25T19:58:08+00:00"
     },
     "HAWK": {
         "state": "RIDING",
         "symbol": "HAWK",
         "mic": null,
         "entry_px": 18.16,
-        "peak_px": 19.205,
-        "updated_at": "2026-12-15T02:59:33+00:00",
-        "last_checked_at": "2026-12-15T02:59:33+00:00"
+        "peak_px": 21.97,
+        "updated_at": "2026-12-25T19:58:50+00:00",
+        "last_checked_at": "2026-12-25T19:58:50+00:00"
     },
     "OFRM": {
         "state": "RIDING",
@@ -6209,20 +6209,22 @@
         "last_checked_at": "2026-12-25T14:25:04+00:00"
     },
     "BYND": {
-        "state": "RIDING",
+        "state": "IDLE",
         "symbol": "BYND",
         "mic": null,
-        "entry_px": 10.69,
-        "peak_px": 10.69,
-        "updated_at": "2026-12-16T02:42:37+00:00"
+        "entry_px": null,
+        "peak_px": null,
+        "updated_at": "2026-12-25T19:58:58+00:00",
+        "cooldown_until": "2026-12-27T19:58:58+00:00"
     },
     "BAI": {
         "state": "RIDING",
         "symbol": "BAI",
         "mic": null,
         "entry_px": 34.24,
-        "peak_px": 34.24,
-        "updated_at": "2026-12-16T02:42:37+00:00"
+        "peak_px": 37.9,
+        "updated_at": "2026-12-25T19:59:07+00:00",
+        "last_checked_at": "2026-12-25T19:59:06+00:00"
     },
     "NEN": {
         "state": "RIDING",
