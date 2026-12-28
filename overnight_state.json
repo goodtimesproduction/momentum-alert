@@ -1,17 +1,5 @@
 {
     "_meta": {
         "last_quality_date": "2026-12-25"
-    },
-    "CARS": {
-        "close_date": "2026-12-21",
-        "early_price": 16.935,
-        "close_price": 16.935,
-        "signals": []
-    },
-    "AGLT": {
-        "close_date": "2026-12-21",
-        "early_price": 16.17,
-        "close_price": 16.17,
-        "signals": []
     }
 }
