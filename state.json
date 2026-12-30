@@ -86,8 +86,8 @@
         "mic": null,
         "entry_px": 33.96,
         "peak_px": 65.89,
-        "updated_at": "2026-12-17T18:45:06+00:00",
-        "last_checked_at": "2026-12-17T18:45:06+00:00"
+        "updated_at": "2026-12-30T14:48:14+00:00",
+        "last_checked_at": "2026-12-30T14:48:14+00:00"
     },
     "AGL": {
         "state": "IDLE",
@@ -120,7 +120,8 @@
         "mic": null,
         "entry_px": 24.44,
         "peak_px": 24.44,
-        "updated_at": "2026-12-17T18:44:49+00:00"
+        "updated_at": "2026-12-30T14:47:33+00:00",
+        "last_checked_at": "2026-12-30T14:47:33+00:00"
     },
     "CHRN": {
         "state": "IDLE",
@@ -265,7 +266,7 @@
         "entry_px": 123.58,
         "peak_px": 123.965,
         "updated_at": "2026-08-14T11:36:50+00:00",
-        "last_checked_at": "2026-12-17T13:54:04+00:00"
+        "last_checked_at": "2026-12-30T14:47:24+00:00"
     },
     "ALHC": {
         "state": "IDLE",
@@ -767,7 +768,8 @@
         "mic": null,
         "entry_px": 29.275,
         "peak_px": 29.275,
-        "updated_at": "2026-12-17T18:44:49+00:00"
+        "updated_at": "2026-12-30T14:47:41+00:00",
+        "last_checked_at": "2026-12-30T14:47:41+00:00"
     },
     "DFTX": {
         "state": "IDLE",
@@ -784,7 +786,7 @@
         "entry_px": 132.6052,
         "peak_px": 135.089996,
         "updated_at": "2026-10-01T23:34:01+00:00",
-        "last_checked_at": "2026-12-17T18:44:57+00:00"
+        "last_checked_at": "2026-12-30T14:48:05+00:00"
     },
     "RTB": {
         "state": "IDLE",
@@ -1612,7 +1614,7 @@
         "entry_px": 29.08,
         "peak_px": 77,
         "updated_at": "2026-09-25T23:43:52+00:00",
-        "last_checked_at": "2026-12-17T18:44:49+00:00"
+        "last_checked_at": "2026-12-30T14:47:49+00:00"
     },
     "LASR": {
         "state": "RIDING",
@@ -2486,9 +2488,9 @@
         "symbol": "TCX",
         "mic": null,
         "entry_px": 14.72,
-        "peak_px": 16,
-        "updated_at": "2026-12-17T18:45:14+00:00",
-        "last_checked_at": "2026-12-17T18:45:14+00:00"
+        "peak_px": 17.88,
+        "updated_at": "2026-12-30T14:48:22+00:00",
+        "last_checked_at": "2026-12-30T14:48:22+00:00"
     },
     "PWP": {
         "state": "IDLE",
@@ -6358,7 +6360,8 @@
         "mic": null,
         "entry_px": 25.3686,
         "peak_px": 25.3686,
-        "updated_at": "2026-12-17T18:44:49+00:00"
+        "updated_at": "2026-12-30T14:47:57+00:00",
+        "last_checked_at": "2026-12-30T14:47:57+00:00"
     },
     "MEGL": {
         "state": "RIDING",
