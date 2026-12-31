@@ -1192,13 +1192,12 @@
         "updated_at": "2026-07-01T20:30:10+00:00"
     },
     "PED": {
-        "state": "IDLE",
+        "state": "RIDING",
         "symbol": "PED",
         "mic": null,
-        "entry_px": null,
-        "peak_px": null,
-        "updated_at": "2026-12-24T20:22:15+00:00",
-        "cooldown_until": "2026-12-26T20:22:15+00:00"
+        "entry_px": 11.53,
+        "peak_px": 11.53,
+        "updated_at": "2026-12-31T21:11:57+00:00"
     },
     "KMTS": {
         "state": "IDLE",
@@ -1675,8 +1674,8 @@
         "mic": null,
         "entry_px": 11.285,
         "peak_px": 17.58,
-        "updated_at": "2026-12-18T22:15:18+00:00",
-        "last_checked_at": "2026-12-18T22:15:18+00:00"
+        "updated_at": "2026-12-31T21:12:33+00:00",
+        "last_checked_at": "2026-12-31T21:12:32+00:00"
     },
     "TXG": {
         "state": "IDLE",
@@ -2133,9 +2132,9 @@
         "symbol": "THC",
         "mic": null,
         "entry_px": 241.22,
-        "peak_px": 297.17001,
-        "updated_at": "2026-12-18T22:14:54+00:00",
-        "last_checked_at": "2026-12-18T22:14:54+00:00"
+        "peak_px": 304.39,
+        "updated_at": "2026-12-31T21:12:07+00:00",
+        "last_checked_at": "2026-12-31T21:12:07+00:00"
     },
     "YYAI": {
         "state": "IDLE",
@@ -2186,13 +2185,13 @@
         "updated_at": "2026-09-15T17:15:20+00:00"
     },
     "FIRY": {
-        "state": "RIDING",
+        "state": "IDLE",
         "symbol": "FIRY",
         "mic": null,
-        "entry_px": 14.16,
-        "peak_px": 17.49,
-        "updated_at": "2026-12-18T22:14:46+00:00",
-        "last_checked_at": "2026-12-18T22:14:46+00:00"
+        "entry_px": null,
+        "peak_px": null,
+        "updated_at": "2026-12-31T21:11:59+00:00",
+        "cooldown_until": "2027-01-02T21:11:59+00:00"
     },
     "KNSA": {
         "state": "RIDING",
@@ -3021,8 +3020,8 @@
         "mic": null,
         "entry_px": 19.18,
         "peak_px": 20.885,
-        "updated_at": "2026-12-18T22:15:02+00:00",
-        "last_checked_at": "2026-12-18T22:15:02+00:00"
+        "updated_at": "2026-12-31T21:12:16+00:00",
+        "last_checked_at": "2026-12-31T21:12:15+00:00"
     },
     "TRUP": {
         "state": "IDLE",
@@ -3607,13 +3606,12 @@
         "updated_at": "2026-09-30T22:38:15+00:00"
     },
     "IMC": {
-        "state": "IDLE",
+        "state": "RIDING",
         "symbol": "IMC",
         "mic": null,
-        "entry_px": null,
-        "peak_px": null,
-        "updated_at": "2026-11-19T16:10:36+00:00",
-        "cooldown_until": "2026-11-21T16:10:36+00:00"
+        "entry_px": 13,
+        "peak_px": 13,
+        "updated_at": "2026-12-31T21:11:57+00:00"
     },
     "SLGL": {
         "state": "RIDING",
@@ -4989,13 +4987,13 @@
         "cooldown_until": "2026-12-23T23:10:31+00:00"
     },
     "IAM": {
-        "state": "RIDING",
+        "state": "IDLE",
         "symbol": "IAM",
         "mic": null,
-        "entry_px": 13.0792,
-        "peak_px": 24.62,
-        "updated_at": "2026-12-18T22:15:10+00:00",
-        "last_checked_at": "2026-12-18T22:15:10+00:00"
+        "entry_px": null,
+        "peak_px": null,
+        "updated_at": "2026-12-31T21:12:24+00:00",
+        "cooldown_until": "2027-01-02T21:12:24+00:00"
     },
     "RTSN": {
         "state": "IDLE",
@@ -6058,8 +6056,8 @@
         "mic": null,
         "entry_px": 10.68,
         "peak_px": 11.85,
-        "updated_at": "2026-12-18T22:15:26+00:00",
-        "last_checked_at": "2026-12-18T22:15:26+00:00"
+        "updated_at": "2026-12-31T21:12:41+00:00",
+        "last_checked_at": "2026-12-31T21:12:41+00:00"
     },
     "DOCU": {
         "state": "RIDING",
@@ -6067,8 +6065,8 @@
         "mic": null,
         "entry_px": 89.895,
         "peak_px": 89.895,
-        "updated_at": "2026-12-18T22:15:35+00:00",
-        "last_checked_at": "2026-12-18T22:15:34+00:00"
+        "updated_at": "2026-12-31T21:12:49+00:00",
+        "last_checked_at": "2026-12-31T21:12:49+00:00"
     },
     "ATRC": {
         "state": "RIDING",
@@ -6076,8 +6074,8 @@
         "mic": null,
         "entry_px": 61.395,
         "peak_px": 63.09,
-        "updated_at": "2026-12-18T22:15:43+00:00",
-        "last_checked_at": "2026-12-18T22:15:43+00:00"
+        "updated_at": "2026-12-31T21:12:57+00:00",
+        "last_checked_at": "2026-12-31T21:12:57+00:00"
     },
     "PD": {
         "state": "RIDING",
